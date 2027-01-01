@@ -3,8 +3,8 @@
 ! Description: Converted third-party tracker list from EFF Privacy Badger's seed data (Badger Sett).
 ! Homepage: https://github.com/HeimD0S/uprivacy
 ! Source: https://github.com/EFForg/privacybadger
-! Version: 202612310401
-! Last modified: 31 Dec 2026 04:01 UTC
+! Version: 202701010419
+! Last modified: 01 Jan 2027 04:19 UTC
 ! Expires: 2 days
 ! Total Rules: 3938
 !
